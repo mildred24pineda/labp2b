@@ -1,0 +1,56 @@
+.DS_Store
+node_modules
+### Node / Vue project .gitignore
+
+# Operating system files
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+
+# Local environment files
+.env
+.env.*
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Package manager lockfiles (uncomment one if you want to track it)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Editor directories and project files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.iml
+
+# Coverage, archives and generated files
+coverage/
+*.tgz
+
+# Vue specific
+public/robots.txt
+.vuepress/dist/
+
+# Misc
+localStorage.json
+
+# Keep this file tracked
+!/.gitignore
